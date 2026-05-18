@@ -1,0 +1,40 @@
+# SlidePilot - Lightweight Terminal Markdown Slide Presentation Engine
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "slidepilot"
+version = "1.0.0"
+description = "Lightweight Terminal Markdown Slide Presentation Engine - Zero dependencies, pure Python"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["presentation", "slides", "markdown", "terminal", "cli", "tui", "zero-dependencies"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+slidepilot = "slidepilot.slidepilot:main"
+
+[tool.setuptools.packages.find]
+include = ["slidepilot*"]
+
+[project.urls]
+Homepage = "https://github.com/gitstq/SlidePilot"
+Repository = "https://github.com/gitstq/SlidePilot"
+Issues = "https://github.com/gitstq/SlidePilot/issues"
